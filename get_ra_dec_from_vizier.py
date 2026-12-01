@@ -36,7 +36,7 @@ if __name__ == '__main__':
 
 # Set the address of the Vizier server
 #MIRROR_ADDRESS = 'vizier.cds.unistra.fr'           # The default
-MIRROR_ADDRESS = 'vizier.cfa.harvard.edu'                # If you want to use a mirror site
+MIRROR_ADDRESS = 'vizier.idia.ac.za'                # If you want to use a mirror site
 # Complete list I have found so far:
 # vizier.cds.unistra.fr (primary CDS node in Strasbourg, France)
 # vizier.cfa.harvard.edu (Center for Astrophysics, USA)
@@ -159,7 +159,6 @@ print(vizierRA, vizierDEC, vizierFilterName)
 preDisplay = timer()
 
 if (result != None) and (len(result)) :
-  print("These are the results")
   result[0].pprint_all(show_name=args.verbose, show_unit=args.verbose, show_dtype=False)
 else :
   if args.verbose :
